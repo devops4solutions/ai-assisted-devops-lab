@@ -1,0 +1,6 @@
+aws_region  = "us-east-1"
+bucket_name = "my-unique-static-site-bucket-name"
+
+tags = {
+  Project = "static-website"
+}

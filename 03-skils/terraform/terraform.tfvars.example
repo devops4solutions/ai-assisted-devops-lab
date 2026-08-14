@@ -1,0 +1,6 @@
+project     = "ai-assisted-devops-lab"
+environment = "dev"
+aws_region  = "us-east-1"
+
+# Optional: append to satisfy S3 global bucket-name uniqueness.
+bucket_suffix = ""

@@ -1,0 +1,6 @@
+aws_region   = "us-east-1"
+project_name = "myproject"
+environment  = "dev"
+
+# Optional — must be globally unique if set. Defaults to "<project_name>-<environment>-website".
+# bucket_name = "myproject-dev-website"
