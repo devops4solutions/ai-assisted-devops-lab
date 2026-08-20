@@ -2,23 +2,27 @@
 
 ## Project Description
 
-This project starts with a simple goal: deploy a static website using an Amazon S3 bucket with Terraform.
+This project starts with a simple goal: deploy a static
+website using an Amazon S3 bucket with Terraform.
 
 Scope for the initial version:
 
 - Create one S3 bucket for static website hosting.
-- Enable secure baseline settings (versioning, encryption, public access controls).
+- Enable secure baseline settings (versioning, encryption, 
+  public access controls).
 - Keep configuration minimal and easy to understand.
 - Use variables for region, bucket name, and environment values.
 
-This serves as a beginner-friendly foundation that can later be extended with CloudFront, Route 53, and CI/CD.
+This serves as a beginner-friendly foundation that can 
+later be extended with CloudFront, Route 53, and CI/CD.
 
 ## Terraform Standards
 
 - Use Terraform for AWS infrastructure.
 - Use reusable modules where appropriate.
 - Use variables for environment-specific configuration.
-- Do not hardcode AWS account IDs, ARNs, regions, or environment-specific values.
+- Do not hardcode AWS account IDs, ARNs, regions, or
+  environment-specific values.
 - Use locals for shared naming and derived values.
 - Use the naming convention `<project>-<environment>-<resource>`.
 
