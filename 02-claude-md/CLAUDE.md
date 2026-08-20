@@ -29,7 +29,7 @@ later be extended with CloudFront, Route 53, and CI/CD.
 ## Provider
 
 - Configure providers at the root level.
-- Do not configure providers inside reusable child modules unless required.
+- Do not configure providers inside reusable child modules.
 - Pin or constrain the Terraform and AWS provider versions.
 
 ## Tags
